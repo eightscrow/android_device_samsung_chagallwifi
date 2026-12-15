@@ -60,9 +60,5 @@ TARGET_VENDOR_PROP += device/samsung/chagallwifi/vendor.prop
 include device/lineage/sepolicy/libperfmgr/sepolicy.mk
 BOARD_VENDOR_SEPOLICY_DIRS += $(LOCAL_PATH)/sepolicy/vendor
 
-# Shims
-TARGET_LD_SHIM_LIBS += \
-    /vendor/bin/gpsd|/vendor/lib/libshim_gpsd.so
-
 # Inherit from the proprietary version
 include vendor/samsung/chagallwifi/BoardConfigVendor.mk

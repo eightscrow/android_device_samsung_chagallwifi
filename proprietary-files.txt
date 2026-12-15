@@ -2,7 +2,7 @@
 # Vendor security patch level 2017-08-01
 
 # GPS
-bin/gpsd:vendor/bin/gpsd
+bin/gpsd:vendor/bin/gpsd|99dda670b0b68c1db8c620990235bd80480182c9|f17f87d70e18b12b5f9e4cc7f63b4f3db9c138d1
 etc/floating_feature.xml:vendor/etc/floating_feature.xml
 lib/hw/gps.default.so:vendor/lib/hw/gps.universal5420.so
 lib/libfloatingfeature.so:vendor/lib/libfloatingfeature.so
