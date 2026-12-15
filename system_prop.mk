@@ -25,3 +25,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
 PRODUCT_PROPERTY_OVERRIDES += \
     keyguard.no_require_sim=true \
     ro.radio.noril=1
+
+# SurfaceFlinger
+PRODUCT_SYSTEM_PROPERTIES += \
+    persist.sys.enable_sf_hwc_backpressure=false
