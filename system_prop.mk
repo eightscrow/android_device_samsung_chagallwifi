@@ -1,5 +1,6 @@
 #
 # Copyright (C) 2018 The LineageOS Project
+# Modified for chagallwifi.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -13,6 +14,12 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 #
+
+# Power
+PRODUCT_PROPERTY_OVERRIDES += \
+    vendor.powerhal.disp.idle_support=false \
+    vendor.powerhal.interaction.min=1200 \
+    vendor.powerhal.interaction.max=2500
 
 # Radio
 PRODUCT_PROPERTY_OVERRIDES += \
