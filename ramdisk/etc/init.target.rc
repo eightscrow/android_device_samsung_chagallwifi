@@ -64,6 +64,10 @@ on boot
     restorecon /sys/power/cpufreq_min_limit
     setprop vendor.powerhal.init 1
 
+    # IR
+    chown system radio /sys/devices/virtual/sec/sec_ir/ir_send
+    restorecon /sys/devices/virtual/sec/sec_ir/ir_send
+
 on post-fs-data
    # Open permissions for touchkey_enable so KeyDisabler can write to it
     chown system root /sys/devices/virtual/sec/sec_touchkey/touchkey_enabled

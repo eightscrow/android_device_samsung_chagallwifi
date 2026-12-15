@@ -19,6 +19,9 @@ include device/samsung/chagall-common/BoardConfigCommon.mk
 
 LOCAL_PATH := device/samsung/chagallwifi
 
+# Include path
+$(call soong_config_set,samsungVars,target_specific_header_path,device/samsung/chagallwifi/include)
+
 # Assert
 TARGET_OTA_ASSERT_DEVICE := chagallwifi
 
