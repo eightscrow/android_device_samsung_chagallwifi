@@ -18,6 +18,9 @@
 */
 -->
 <resources>
+    <!-- The touchscreen driver wakes the device on a double tap -->
+    <bool name="config_supportDoubleTapWake">true</bool>
+
     <!-- Flag indicating whether the current device allows sms service.
          If true, this means that the device supports both sending and
          receiving sms via the telephony network.
