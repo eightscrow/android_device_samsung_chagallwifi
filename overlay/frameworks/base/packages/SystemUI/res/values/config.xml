@@ -5,4 +5,7 @@
 -->
 <resources>
     <bool name="config_enablePrivacyDot">false</bool>
+
+    <!-- The HWC cannot compose a scaled wallpaper layer -->
+    <bool name="config_imageWallpaperDisplaySized">true</bool>
 </resources>
