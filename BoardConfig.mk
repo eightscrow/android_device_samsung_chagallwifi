@@ -21,6 +21,9 @@ include device/samsung/chagall-common/BoardConfigCommon.mk
 LOCAL_PATH := device/samsung/chagallwifi
 
 # Include path
+TARGET_SPECIFIC_HEADER_PATH += \
+    $(LOCAL_PATH)/include \
+    device/samsung/chagalllte/include
 $(call soong_config_set,samsungVars,target_specific_header_path,device/samsung/chagallwifi/include)
 
 # Assert
