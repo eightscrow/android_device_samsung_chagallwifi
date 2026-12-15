@@ -4,19 +4,15 @@ on boot
     chown system radio /sys/class/fingerprint/fingerprint/type_check
 
     # Headphones (Headset)
-    chown system system /sys/class/input/input11/enabled
-    chmod 0660 /sys/class/input/input11/enabled
-
-    # Capacitive Buttons (sec_touchkey)
-    chown system radio /sys/class/input/input10/enabled
+    chown system system /sys/class/input/input10/enabled
     chmod 0660 /sys/class/input/input10/enabled
 
-    # Physical Home Button (gpio-keys)
+    # Capacitive Buttons (sec_touchkey)
     chown system radio /sys/class/input/input9/enabled
     chmod 0660 /sys/class/input/input9/enabled
 
-    # Grip Sensor
-    chown system system /sys/class/input/input8/enabled
+    # Physical Home Button (gpio-keys)
+    chown system radio /sys/class/input/input8/enabled
     chmod 0660 /sys/class/input/input8/enabled
 
     # Light Sensor
@@ -48,14 +44,6 @@ on boot
     # Micro-USB IC (max77803-muic)
     chown system system /sys/class/input/input1/enabled
     chmod 0660 /sys/class/input/input1/enabled
-
-    # Grip_sensor
-    chown system radio /sys/class/sensors/grip_sensor/vendor
-    chown system radio /sys/class/sensors/grip_sensor/name
-    chown system radio /sys/class/sensors/grip_sensor/raw_data
-    chown system radio /sys/class/sensors/grip_sensor/calibration
-    chown system radio /sys/class/sensors/grip_sensor/threshold
-    chown system radio /sys/class/sensors/grip_sensor/onoff
 
     # Power HAL
     chown system system /sys/devices/platform/mali.0/dvfs_min_lock
