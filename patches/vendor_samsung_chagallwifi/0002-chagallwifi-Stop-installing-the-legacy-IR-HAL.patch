@@ -1,0 +1,23 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: eightscrow <183341520+eightscrow@users.noreply.github.com>
+Date: Tue, 15 Dec 2026 11:54:32 +0200
+Subject: chagallwifi: Stop installing the legacy IR HAL
+
+android.hardware.ir-service.samsung writes the IR node itself and loads
+no HAL module.
+---
+ chagallwifi-vendor.mk | 1 -
+ 1 file changed, 1 deletion(-)
+
+diff --git a/chagallwifi-vendor.mk b/chagallwifi-vendor.mk
+index a16eabc..b861f17 100644
+--- a/chagallwifi-vendor.mk
++++ b/chagallwifi-vendor.mk
+@@ -23,7 +23,6 @@ PRODUCT_COPY_FILES += \
+     vendor/samsung/chagallwifi/proprietary/vendor/lib/hw/gps.universal5420.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/gps.universal5420.so \
+     vendor/samsung/chagallwifi/proprietary/vendor/lib/sensors.universal5420.so:$(TARGET_COPY_OUT_VENDOR)/lib/sensors.universal5420.so \
+     vendor/samsung/chagallwifi/proprietary/vendor/lib/libfloatingfeature.so:$(TARGET_COPY_OUT_VENDOR)/lib/libfloatingfeature.so \
+-    vendor/samsung/chagallwifi/proprietary/vendor/lib/hw/consumerir.universal5420.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/consumerir.universal5420.so \
+     vendor/samsung/chagallwifi/proprietary/vendor/etc/nxp/BargeIn/Tx_ControlParams_WIDEBAND_ANALOG_DOCK.txt:$(TARGET_COPY_OUT_VENDOR)/etc/nxp/BargeIn/Tx_ControlParams_WIDEBAND_ANALOG_DOCK.txt \
+     vendor/samsung/chagallwifi/proprietary/vendor/etc/nxp/BargeIn/Tx_ControlParams_WIDEBAND_BLUETOOTH_SCO_HEADSET.txt:$(TARGET_COPY_OUT_VENDOR)/etc/nxp/BargeIn/Tx_ControlParams_WIDEBAND_BLUETOOTH_SCO_HEADSET.txt \
+     vendor/samsung/chagallwifi/proprietary/vendor/etc/nxp/BargeIn/Tx_ControlParams_WIDEBAND_EARPIECE.txt:$(TARGET_COPY_OUT_VENDOR)/etc/nxp/BargeIn/Tx_ControlParams_WIDEBAND_EARPIECE.txt \

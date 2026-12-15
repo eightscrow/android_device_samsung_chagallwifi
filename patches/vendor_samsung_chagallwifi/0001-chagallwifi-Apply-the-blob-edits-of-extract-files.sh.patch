@@ -1,0 +1,68 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: eightscrow <183341520+eightscrow@users.noreply.github.com>
+Date: Tue, 15 Dec 2026 11:54:32 +0200
+Subject: chagallwifi: Apply the blob edits of extract-files.sh
+
+Generated as extract-files.sh in device/samsung/chagallwifi does:
+patchelf 0.9 adds the GPS shim as a DT_NEEDED entry of gpsd and drops
+its unused ICU link.
+---
+ proprietary/vendor/bin/gpsd | Bin 4306028 -> 5540528 bytes
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+diff --git a/proprietary/vendor/bin/gpsd b/proprietary/vendor/bin/gpsd
+index 8533b776914d49210e3205f161b64e4dd70165f3..73c7097307066edac65e8d05e058a57e3d25315c 100755
+GIT binary patch
+delta 11508
+zcmaF!qK#?8)JsegWW*T?LKya}cVu8-U|=<2P+;I<&|r{bkltv_End&faE66}VTYV9
+z!xTma1|bG+h8|`HhCh<J40jkH{I47g3=E38Al+d3U?v8JH|n|!B2amM1_lNfZCwT#
+zC|`hqfuW$vfq{jAfkBW#h=G}jfx$)tq27X-fnkHJE`th4eLVv=!wMD#hCOn+3=^OZ
+zn9ah#;G>|+paD|Az|C-kfq|hyNteL}%5P?7U|^8eW!S(3abPkd1H%#xg#Hf<3=Ay_
+zx(qc?^@|u87);c489Jc+!$|hkgM6IB$iQ$#QI{bDs-T~VfnkrjE`tG-Uw~#IBLf2i
+z2i%8(3=0?-7$zv{GPpq18!<63h#>j6h>3yW22zLxGcz!-Nb54JVPdEU2WcV~14DqE
+zE<*y;fL;~`h7tu`h8`&2ni17Uml+utRMd4DW<cdvq51F+0|P^YqAmj{DwG(w84?f{
+zg6+%XWMH@>smq|iP!9=03l;{3E3$|nPvT%;$lcDwpuoVu05SlSHjqPTEfcB*mjxIY
+zOe7I$<Rue?zXIyOt)SF{6e5Qi85nfbbr~kqLlxMIF)-Ya0=Wp{pc|k>BB#qR2bw07
+zIT#pxksP!c&Bv}F^{_<6z|G)|=AlI#3=F;7nHW|<JtV}*z~E`j%uqjr5#qxnv^Z*H
+zVPFVRKsYFpfq@|bDV4uvWMBx;&}9gLdO#jcJ^<uEEnNlys0Ua%QPYS&CpedZ(m2G&
+zPH5T4osoe-K~<N51(M1q-<OgX<Yv%fVPN<ptIOa3v34@Qw7elVLk^l_Z=>pE*vE{L
+zz9z>@%hz)=2r)4*Xdp#Os2~G_jhrq+3B+uMc18w<ElRo!IS>~xybwc8m7IbM3@%6o
+z!)#^-h96RhM6eqc$x!pQBIj#RsydC9jGr;1IAF5849J-g0}1K}((;Iih*A3oHUdV&
+ze>D6DG6Y7`-#~``X!$#u{zlW^K!(6*`Wwj5A1(hz)8A<N8^{nCO@9L!`lIFFX!;vX
+ze*+l;qv>xTLw~gV8%=)$oBq^^w7%KYq}|knvE9^!som6sx!u%+rQOtowcXT&t=-gw
+zz1`G=qutbmv)$B$tKHOuyWP};r`^<qx82l)uieyyzunYCpxx9&u-()|sNK{=xZTu5
+zq}|j+wB6K1tliW^yxr79qTSR)vfb1~s@>E?y4}=7rrp#;w%yc3uHDo`zTMPBq21I(
+zvE9@}som5>x!u%6rQOs-wcXT2t=-f_z1`GAquta*v)$B0tKHN@yWP}8r`^;<x82l4
+zuiex{zunZtpxxBOu-(+esNK}WxZTtQ<R8;^QxmgxQxo%cQxl7JQxnT}QxmIpQxofU
+zQxltZQxn^EQxm&(Qxp4kQxk{nrY4TwtRp?aCJ~unC{VWjftBNwQeIgG1_sbfFle4z
+zVEW1pj@gW|(?vHr1~YO^&)n!(%*eg{?nXy-#_c+r9UT~*-!d>TurV+&faa1N3PTt`
+zID?Ua0b~qlb`)d`Xr>)B4+v7j#K6F?q9_E6*(5+J7^d%!bd=q0;Od~jIZBR(z-S1J
+zhQMeDjE2By2#kinXb6mkz-S1Jh5$Js@PtJc)G-0A5{6+1Mg|5D26akUCKf8Q1U@ZE
+znapS@GMR^wV`7NH#48GuMHm$(PEnX_!l(dRs>lG-3ZgeiF))BI*jNDu22fuH)Zc+&
+zP`?L+LGmCgK;5XX;tbR4EgfSeL7g5hP-jVkf#K`F|M?askbYL-^uLylFD46EvTSyg
+a`64cylbKYUk(nExUQnE(SDX*(AprnwohGCJ
+
+delta 1654
+zcmdlm^%B#Y7i~-vWW-Gv7#Q}fcVu8-U|=<2P+;I>&|r{bklkp^End&VaE66}VTYV9
+z!xTma1|bF>h8|`HhCh<J40jkH{I47g3=E38Al+d3U?v8JH|n|!B2amM1_lNfZCwT#
+zC|`hqfuW$vfq{jAfkBW#n1Pvzfx$)tq27X-fnkHJE`th4eLVvY!wMD#hCOn+3=^OZ
+zn9ah#;G>|+paD|Az{7Bafq|hyNteL}%5P?7U|^8eW!S(3abPkd1H%#xg#Hf<3=Ay_
+zx(qc?^@|u87);c489Jc+!$|hkgM6IB$iQ$#QI{bDs-T~VfnkrjE`tG-Uw~#IBLf2i
+z2i%833=0?-7$zv{GPpq18!<63h#>j6h>3yW22zLxGcz!-Nb54JVPdEU2WcV~14DqE
+zE<*y;fL;~`h7tu`h8`&2ni17Uml+utRMd4DW<cdvq51F+0|P^YqAmj{DwG&_7!nW`
+zg6+%XWMH@>smq|iP!9=03l;{3E3$|nPvT%;$lcDwpuoVu05SlSHjqPTEfcB*mjxIY
+zOe7I$<Rue?zXIyOt)SF{6e5Qi85nfbbr~kqLlxMIF)-Ya0=Wp{pc|k>BB#qR2bw07
+zIT#pxksP!c&Bv}F^{_<6z{B8;=AlI#3=F;7nHW|<JtV}*z~E`j%uqjr5#qxnv^Z*H
+zVPFVRKsYFpfq@|bDV4uvWMBx;&}9gLdO#jcJ^<uEEnNlys0Ua%QPYS&CpedZ(m2G&
+zPH5T4osoe-K~<N51(M1q-<OgX<YCZaVPN<ptIOa3v34@Qw7ek?Lk^l_Z=>pE*vE{L
+zz9z>@%h&TT2r)4*Xdp#Os2~G_jhrq+3B+uMc18w<ElRo!IS>~xybwc8m7IbM3@%6o
+z!)#^-h96RhM6eqc$x!pQBIj#RsydC9jGr;1IAF58j65UH_T@z(-^80uP1;RO7~4%v
+znA%NEnA=TFSlUfZSldla*xF4^*xOA_IND83INME4xY|ukxZ6!lc-l=(c-u`)_}WcP
+z_}fiQ1lmna1lvtbgxXC_gxgI`MA}VFMB7bG#M(_w#M@0xB-%|)B->3*q}okQq}xqR
+zWZF$lWZO+m<l0S5<l9Y66xvNq6x&Trl-f;Al-o^BRN75VRNGBW)Y?r=)Z0x>G}=u~
+zG}}#0wAxKgwA)QhblOc#blXi$^x92L^xI8M4BAai4BJgjjM`02jN463K>jgpH#IS9
+zH#ISDH#M<nH#M<rH#M<pH#M<tH#M<oH#M<sH#M<qH#M<uH#KqCZffG_%{twqFeHY{
+zL56{Wi-CdRtN8SFg&|^$)zkMDhP>GR)XK5H)RdKhfdN!RfeK(y2>?o2pc0IUfq?;}
+z5rn^rgK{JUgVZuiZ`|OR&B!|a?FPqSM(*j38y$-odA4ue=%~)9`j&x#fsKKI0c1#n
+drz1myr6WTEBLf4-B9IXvi#WF5+~nxY2mk?*^`rm*
+
