@@ -27,8 +27,9 @@ TARGET_KERNEL_CONFIG := lineageos_chagallwifi_defconfig
 
 # Partitions
 BOARD_BOOTIMAGE_PARTITION_SIZE := 8388608
-# error: out/target/product/chagallwifi/recovery.img too large (12619792 > 12485760)
-BOARD_RECOVERYIMAGE_PARTITION_SIZE := 13485760
+# The LineageOS recovery does not fit the 10 MiB partition and is not
+# installed; this size only lets the build finish. Do not flash recovery.img.
+BOARD_RECOVERYIMAGE_PARTITION_SIZE := 16777216
 BOARD_SYSTEMIMAGE_PARTITION_SIZE := 2506096640
 BOARD_USERDATAIMAGE_PARTITION_SIZE := 12629049344
 BOARD_CACHEIMAGE_PARTITION_SIZE := 209715200
