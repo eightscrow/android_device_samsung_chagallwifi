@@ -1,7 +1,4 @@
 on boot
-# Fingerprint
-    mkdir /dev/validity 0770 system system
-    mkdir /data/validity 0770 system system
 
     # Fingerprint Sensor
     chown system radio /sys/class/fingerprint/fingerprint/type_check
@@ -61,9 +58,3 @@ on boot
 on post-fs-data
    # Open permissions for touchkey_enable so KeyDisabler can write to it
     chown system root /sys/devices/virtual/sec/sec_touchkey/touchkey_enabled
-
-# SENSOR FRAMEWORK : starts fingerprintService
-#service vcsFPService /vendor/bin/vcsFPService
-#    class main
-#    user system
-#    group system
