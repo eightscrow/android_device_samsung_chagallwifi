@@ -2,6 +2,7 @@
 <!--
 /*
 ** Copyright 2011, The Android Open Source Project
+** Modified for chagallwifi.
 **
 ** Licensed under the Apache License, Version 2.0 (the "License");
 ** you may not use this file except in compliance with the License.
@@ -37,4 +38,7 @@
          available on *any* device with a telephony radio, even if the
          device is data-only. -->
     <bool name="config_voice_capable">false</bool>
+
+    <!-- A scaled wallpaper layer cannot be composed by the HWC -->
+    <item name="config_wallpaperMaxScale" format="float" type="dimen">1.0</item>
 </resources>
