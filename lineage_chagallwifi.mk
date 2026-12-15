@@ -37,7 +37,8 @@ PRODUCT_MANUFACTURER := samsung
 PRODUCT_GMS_CLIENTID_BASE := android-samsung
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRODUCT_NAME=chagallwifi \
-    PRIVATE_BUILD_DESC="chagallwifixx-user 6.0.1 MMB29K T800OXA1CVG1 release-keys"
+    DeviceProduct=chagallwifixx \
+    BuildDesc="chagallwifixx-user 6.0.1 MMB29K T800OXA1CVG1 release-keys"
 
 BUILD_FINGERPRINT := samsung/chagallwifixx/chagallwifi:6.0.1/MMB29K/T800OXA1CVG1:user/release-keys
+BUILD_SYSTEM_FINGERPRINT := $(BUILD_FINGERPRINT)
