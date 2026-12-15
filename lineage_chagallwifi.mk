@@ -24,6 +24,9 @@ $(call inherit-product, device/samsung/chagallwifi/device.mk)
 # Inherit some common lineage stuff
 $(call inherit-product, vendor/lineage/config/common_full_tablet_wifionly.mk)
 
+# APEX
+PRODUCT_COMPRESSED_APEX := false
+
 # Device identifier. This must come after all inclusions
 PRODUCT_DEVICE := chagallwifi
 PRODUCT_NAME := lineage_chagallwifi
